@@ -17,7 +17,8 @@ ENTRY = (
     "Gus: They ignored my invoice. They'll ignore a robot faster.\n\n"
     "Me: They won't meet the robot. It goes out under your name, from "
     "your number, and you can bin my draft if it doesn't sound like you. "
-    "One name, one draft, free to check. If he pays, we do the other 18.\n\n"
+    "One name, one draft, free to check, nothing to cancel if he "
+    "doesn't pay. If he pays, we do the other 18.\n\n"
     "Gus: ...Fine. One name. He's had my wrench since March too."
 )
 
